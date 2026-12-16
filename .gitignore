@@ -4,5 +4,9 @@ lab2/child
 lab2/*.txt
 !lab2/input.txt
 lab3/timsort
+lab4/parent
+lab4/child
+lab4/*.txt
+!lab4/input.txt
 *.o
 .DS_Store
