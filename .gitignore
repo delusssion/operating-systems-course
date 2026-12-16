@@ -8,5 +8,8 @@ lab4/parent
 lab4/child
 lab4/*.txt
 !lab4/input.txt
+lab5/program1
+lab5/program2
+*.so
 *.o
 .DS_Store
