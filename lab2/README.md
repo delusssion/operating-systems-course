@@ -1,15 +1,15 @@
-# Lab 2 — processes and pipes (variant 2)
+# Лабораторная работа 2 — вариант 2: процессы и каналы
 
-Parent reads a file name, creates `pipe1` and `pipe2` and starts `child`
-(`fork` + `execl`). Child's stdin is `pipe1`, child's stdout is `pipe2`.
-The parent sends lines like `1.5 2 3` to the child, the child sums the float
-numbers, writes the sum to the file and sends the answer back through `pipe2`.
+Родитель читает имя файла, создаёт каналы `pipe1` и `pipe2` и запускает `child`
+(`fork` + `execl`). Стандартный ввод ребёнка связан с `pipe1`, стандартный вывод — с `pipe2`.
+Родитель отправляет ребёнку строки вида `1.5 2 3`, ребёнок складывает числа типа `float`,
+пишет сумму в файл и отправляет ответ обратно через `pipe2`.
 
 ```
 make
-./parent              # interactive, finish with Ctrl+D
-./parent < input.txt  # example input
+./parent              # ввод вручную, завершить Ctrl+D
+./parent < input.txt  # пример ввода
 cat result.txt
 ```
 
-Run from this directory: the parent starts `./child`.
+Запускать нужно из этой папки: родитель запускает `./child`.

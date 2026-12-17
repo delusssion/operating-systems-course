@@ -1,25 +1,25 @@
-# Lab 4 — memory-mapped files and signals (variant 2)
+# Лабораторная работа 4 — вариант 2: отображаемые файлы и сигналы
 
-Same task as in [lab2](../lab2), but without pipes. Parent reads a file name,
-creates a temporary file, maps it into memory (`mmap` with `MAP_SHARED`) and
-starts `child` (`fork` + `execl`). The child maps the same file, so both
-processes see one `SharedData` struct (`shared.h`).
+Та же задача, что в [лабе 2](../lab2), но без каналов. Родитель читает имя файла,
+создаёт временный файл, отображает его в память (`mmap` с `MAP_SHARED`) и запускает
+`child` (`fork` + `execl`). Ребёнок отображает тот же файл, поэтому оба процесса
+работают с одной структурой `SharedData` (`shared.h`).
 
-1. The parent puts a line like `1.5 2 3` into the mapped file and sends `SIGUSR1`.
-2. The child sums the float numbers, writes the sum to the result file,
-   puts the answer into the mapped file and sends `SIGUSR2`.
-3. On Ctrl+D the parent sets `finish`, sends `SIGUSR1` and waits for the child.
+1. Родитель кладёт строку вида `1.5 2 3` в отображаемый файл и посылает `SIGUSR1`.
+2. Ребёнок складывает числа типа `float`, пишет сумму в файл результата,
+   кладёт ответ в отображаемый файл и посылает `SIGUSR2`.
+3. По Ctrl+D родитель выставляет `finish`, посылает `SIGUSR1` и ждёт завершения ребёнка.
 
-Lines longer than 4096 bytes are sent in several parts. The signals are blocked
-and are received only inside `sigsuspend`, so they can not be lost.
-If the child dies, the parent gets `SIGCHLD`. If the parent dies, the child
-notices it with `getppid` (checked once a second by `alarm`).
+Строки длиннее 4096 байт передаются в несколько частей. Сигналы заблокированы
+и принимаются только внутри `sigsuspend`, поэтому не теряются.
+Если ребёнок завершится, родитель получит `SIGCHLD`. Если завершится родитель,
+ребёнок заметит это через `getppid` (проверка раз в секунду с помощью `alarm`).
 
 ```
 make
-./parent              # interactive, finish with Ctrl+D
-./parent < input.txt  # example input
+./parent              # ввод вручную, завершить Ctrl+D
+./parent < input.txt  # пример ввода
 cat result.txt
 ```
 
-Run from this directory: the parent starts `./child`.
+Запускать нужно из этой папки: родитель запускает `./child`.
