@@ -10,6 +10,8 @@ lab4/*.txt
 !lab4/input.txt
 lab5/program1
 lab5/program2
+lab6-8/manager
+lab6-8/node
 *.so
 *.o
 .DS_Store
