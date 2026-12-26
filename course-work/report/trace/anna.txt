@@ -1,0 +1,146 @@
+1045  execve("./build/client", ["./build/client", "anna"], 0xffffcef90a20 /* 8 vars */) = 0
+1045  brk(NULL)                         = 0xaaaaf4183000
+1045  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffffadab0000
+1045  faccessat(AT_FDCWD, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+1045  openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+1045  fstat(3, {st_mode=S_IFREG|0644, st_size=8744, ...}) = 0
+1045  mmap(NULL, 8744, PROT_READ, MAP_PRIVATE, 3, 0) = 0xffffadaad000
+1045  close(3)                          = 0
+1045  openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libstdc++.so.6", O_RDONLY|O_CLOEXEC) = 3
+1045  read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1045  fstat(3, {st_mode=S_IFREG|0644, st_size=2633224, ...}) = 0
+1045  mmap(NULL, 2714760, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xffffad7e1000
+1045  mmap(0xffffad7f0000, 2649224, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xffffad7f0000
+1045  munmap(0xffffad7e1000, 61440)     = 0
+1045  munmap(0xffffada77000, 3208)      = 0
+1045  mprotect(0xffffada5d000, 32768, PROT_NONE) = 0
+1045  mmap(0xffffada65000, 57344, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x275000) = 0xffffada65000
+1045  mmap(0xffffada73000, 15496, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xffffada73000
+1045  close(3)                          = 0
+1045  openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = 3
+1045  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1045  fstat(3, {st_mode=S_IFREG|0644, st_size=133696, ...}) = 0
+1045  mmap(NULL, 263104, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xffffad7af000
+1045  mmap(0xffffad7b0000, 197568, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xffffad7b0000
+1045  munmap(0xffffad7af000, 4096)      = 0
+1045  munmap(0xffffad7e1000, 58304)     = 0
+1045  mprotect(0xffffad7cf000, 65536, PROT_NONE) = 0
+1045  mmap(0xffffad7df000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1f000) = 0xffffad7df000
+1045  close(3)                          = 0
+1045  openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+1045  read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\360\206\2\0\0\0\0\0"..., 832) = 832
+1045  fstat(3, {st_mode=S_IFREG|0755, st_size=1722920, ...}) = 0
+1045  mmap(NULL, 1892240, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xffffad5e2000
+1045  mmap(0xffffad5f0000, 1826704, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xffffad5f0000
+1045  munmap(0xffffad5e2000, 57344)     = 0
+1045  munmap(0xffffad7ae000, 8080)      = 0
+1045  mprotect(0xffffad78a000, 77824, PROT_NONE) = 0
+1045  mmap(0xffffad79d000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x19d000) = 0xffffad79d000
+1045  mmap(0xffffad7a2000, 49040, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xffffad7a2000
+1045  close(3)                          = 0
+1045  openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = 3
+1045  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1045  fstat(3, {st_mode=S_IFREG|0644, st_size=591800, ...}) = 0
+1045  mmap(NULL, 720920, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xffffad53f000
+1045  mmap(0xffffad540000, 655384, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xffffad540000
+1045  munmap(0xffffad53f000, 4096)      = 0
+1045  munmap(0xffffad5e1000, 57368)     = 0
+1045  mprotect(0xffffad5c5000, 106496, PROT_NONE) = 0
+1045  mmap(0xffffad5df000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x8f000) = 0xffffad5df000
+1045  close(3)                          = 0
+1045  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffffadaab000
+1045  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffffadaa9000
+1045  set_tid_address(0xffffadaac210)   = 1045
+1045  set_robust_list(0xffffadaac220, 24) = 0
+1045  rseq(0xffffadaac860, 0x20, 0, 0xd428bc00) = 0
+1045  mprotect(0xffffad79d000, 12288, PROT_READ) = 0
+1045  mprotect(0xffffad5df000, 4096, PROT_READ) = 0
+1045  mprotect(0xffffad7df000, 4096, PROT_READ) = 0
+1045  mprotect(0xffffada65000, 45056, PROT_READ) = 0
+1045  mprotect(0xaaaab67bf000, 4096, PROT_READ) = 0
+1045  mprotect(0xffffadab6000, 8192, PROT_READ) = 0
+1045  prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+1045  munmap(0xffffadaad000, 8744)      = 0
+1045  futex(0xffffada737ec, FUTEX_WAKE_PRIVATE, 2147483647) = 0
+1045  getrandom("\xfa\xc2\x14\xbe\x10\x54\x7c\x14", 8, GRND_NONBLOCK) = 8
+1045  brk(NULL)                         = 0xaaaaf4183000
+1045  brk(0xaaaaf41a4000)               = 0xaaaaf41a4000
+1045  ioctl(0, TCGETS, 0xffffcba6e160)  = -1 ENOTTY (Inappropriate ioctl for device)
+1045  openat(AT_FDCWD, "/tmp/osi-messenger.mmap", O_RDWR|O_CLOEXEC) = 3
+1045  fstat(3, {st_mode=S_IFREG|0600, st_size=9064512, ...}) = 0
+1045  mmap(NULL, 9064512, PROT_READ|PROT_WRITE, MAP_SHARED, 3, 0) = 0xffffacc9a000
+1045  close(3)                          = 0
+1045  openat(AT_FDCWD, "/dev/shm/sem.osi-msg-1039", O_RDWR|O_NOFOLLOW|O_CLOEXEC) = 3
+1045  fstat(3, {st_mode=S_IFREG|0600, st_size=32, ...}) = 0
+1045  mmap(NULL, 32, PROT_READ|PROT_WRITE, MAP_SHARED, 3, 0) = 0xffffadaaf000
+1045  close(3)                          = 0
+1045  kill(1039, 0)                     = 0
+1045  getpid()                          = 1045
+1045  openat(AT_FDCWD, "/dev/shm/sem.osi-msg-1039-0", O_RDWR|O_NOFOLLOW|O_CLOEXEC) = 3
+1045  fstat(3, {st_mode=S_IFREG|0600, st_size=32, ...}) = 0
+1045  mmap(NULL, 32, PROT_READ|PROT_WRITE, MAP_SHARED, 3, 0) = 0xffffadaae000
+1045  close(3)                          = 0
+1045  futex(0xffffadaaf000, FUTEX_WAKE, 1) = 1
+1045  kill(1039, 0)                     = 0
+1045  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=1000000}, 0xffffcba6bef0) = 0
+1045  fstat(1, {st_mode=S_IFREG|0644, st_size=0, ...}) = 0
+1045  write(1, "\320\222\321\213 \320\262\320\276\321\210\320\273\320\270 \320\272\320\260\320\272 anna. \320\241\320"..., 62) = 62
+1045  rt_sigaction(SIGRT_1, {sa_handler=0xffffad6726e0, sa_mask=[], sa_flags=SA_ONSTACK|SA_RESTART|SA_SIGINFO}, NULL, 8) = 0
+1045  rt_sigprocmask(SIG_UNBLOCK, [RTMIN RT_1], NULL, 8) = 0
+1045  mmap(NULL, 8454144, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0xffffac48a000
+1045  mprotect(0xffffac49a000, 8388608, PROT_READ|PROT_WRITE) = 0
+1045  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+1045  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xffffacc99230, parent_tid=0xffffacc99230, exit_signal=0, stack=0xffffac48a000, stack_size=0x80ea20, tls=0xffffacc998a0}, 88) = -1 ENOSYS (Function not implemented)
+1045  clone(child_stack=0xffffacc98a20, flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, parent_tid=[1046], tls=0xffffacc998a0, child_tidptr=0xffffacc99230) = 1046
+1046  rseq(0xffffacc99880, 0x20, 0, 0xd428bc00 <unfinished ...>
+1045  rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+1046  <... rseq resumed>)               = 0
+1045  <... rt_sigprocmask resumed>NULL, 8) = 0
+1046  set_robust_list(0xffffacc99240, 24 <unfinished ...>
+1045  pselect6(1, [0], NULL, NULL, {tv_sec=1, tv_nsec=0}, NULL <unfinished ...>
+1046  <... set_robust_list resumed>)    = 0
+1046  rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+1046  futex(0xffffadaae000, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+1045  <... pselect6 resumed>)           = 0 (Timeout)
+1045  kill(1039, 0)                     = 0
+1045  pselect6(1, [0], NULL, NULL, {tv_sec=1, tv_nsec=0}, NULL) = 1 (in [0], left {tv_sec=0, tv_nsec=631542958})
+1045  read(0, "/create os\n", 4096)     = 11
+1045  futex(0xffffada737f8, FUTEX_WAKE_PRIVATE, 2147483647) = 0
+1045  futex(0xffffadaaf000, FUTEX_WAKE, 1) = 1
+1045  pselect6(1, [0], NULL, NULL, {tv_sec=1, tv_nsec=0}, NULL <unfinished ...>
+1046  <... futex resumed>)              = 0
+1046  mmap(NULL, 134217728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffffa4400000
+1046  munmap(0xffffa4400000, 62914560)  = 0
+1046  munmap(0xffffac000000, 4194304)   = 0
+1046  mprotect(0xffffa8000000, 135168, PROT_READ|PROT_WRITE) = 0
+1046  write(1, "\320\223\321\200\321\203\320\277\320\277\320\260 os \321\201\320\276\320\267\320\264\320\260\320\275\320\260\n", 31) = 31
+1046  futex(0xffffadaae000, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY) = 0
+1046  write(1, "[os] boris \321\202\320\265\320\277\320\265\321\200\321\214 \320\262 \320\263\321\200\321"..., 40) = 40
+1046  futex(0xffffadaae000, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+1045  <... pselect6 resumed>)           = 1 (in [0], left {tv_sec=0, tv_nsec=398208333})
+1045  read(0, "/g os hello\n", 4096)    = 12
+1045  futex(0xffffadaaf000, FUTEX_WAKE, 1) = 1
+1045  pselect6(1, [0], NULL, NULL, {tv_sec=1, tv_nsec=0}, NULL <unfinished ...>
+1046  <... futex resumed>)              = 0
+1046  openat(AT_FDCWD, "/etc/localtime", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1046  write(1, "14:03:18 [os] \320\262\321\213: hello\n", 26) = 26
+1046  futex(0xffffadaae000, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY) = 0
+1046  write(1, "[os] boris \320\276\321\202\320\272\320\273\321\216\321\207\320\270\320\273\321\201\321\217("..., 41) = 41
+1046  futex(0xffffadaae000, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+1045  <... pselect6 resumed>)           = 1 (in [0], left {tv_sec=0, tv_nsec=684530000})
+1045  read(0, "/quit\n", 4096)          = 6
+1045  futex(0xffffadaaf000, FUTEX_WAKE, 1) = 1
+1045  kill(1039, 0)                     = 0
+1045  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=5000000},  <unfinished ...>
+1046  <... futex resumed>)              = 0
+1046  rt_sigprocmask(SIG_BLOCK, ~[RT_1], NULL, 8) = 0
+1046  madvise(0xffffac48a000, 8314880, MADV_DONTNEED) = 0
+1046  exit(0)                           = ?
+1046  +++ exited with 0 +++
+1045  <... clock_nanosleep resumed>0xffffcba6c500) = 0
+1045  futex(0xffffadaaf000, FUTEX_WAKE, 1) = 1
+1045  munmap(0xffffadaae000, 32)        = 0
+1045  munmap(0xffffadaaf000, 32)        = 0
+1045  munmap(0xffffacc9a000, 9064512)   = 0
+1045  exit_group(0)                     = ?
+1045  +++ exited with 0 +++
